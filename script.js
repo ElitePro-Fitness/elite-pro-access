@@ -47,7 +47,7 @@ html5QrCode.start(
       message.innerHTML = "<b>Erreur</b><br><br>" + error;
     }
 
-    setTimeout(resetScanner, 10000);
+    setTimeout(resetScanner, 4000);
   },
   function () {
   }
